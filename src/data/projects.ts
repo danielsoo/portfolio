@@ -512,7 +512,7 @@ export const projects: Project[] = [
     slug: "hangukgwan",
     title: "Hangukgwan — Ordering App",
     type: "Full-Stack",
-    badge: "Software Engineer · Summer 2022 & 2025",
+    badge: "Software Engineer · Summer 2024 & 2025",
     badgeColor: "bg-cyan-500/10 text-cyan-400",
     shortDescription:
       "Built and run the live ordering, POS, and back-office system for a two-store business in Zhubei, Taiwan — 650+ commits, 211 test files. QR table ordering prints straight to the kitchen; the owner gets payroll from photographed time cards, a 20,877-row ingredient ledger with 21 months of price trends, and monthly P&L sent to LINE.",

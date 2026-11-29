@@ -257,7 +257,7 @@ export const messages = {
           ko: "한국관 — 주문 시스템 (대만)",
         },
         location: { en: "Remote · Zhubei, Taiwan", ko: "원격 · 대만 주베이" },
-        period: { en: "Summer 2022, Summer 2025", ko: "2022년 여름, 2025년 여름" },
+        period: { en: "Summer 2024, Summer 2025", ko: "2024년 여름, 2025년 여름" },
         bullets: [
           {
             en: "Built and run the live ordering, POS, and back-office system for a two-store business — 650+ commits and 211 test files, where every push to main deploys to the open stores.",
@@ -889,7 +889,7 @@ export const messages = {
       hangukgwan: {
         title: { en: "Hangukgwan — Ordering App", ko: "한국관 — 주문 앱" },
         type: { en: "Full-Stack", ko: "풀스택" },
-        badge: { en: "Software Engineer · Summer 2022 & 2025", ko: "소프트웨어 엔지니어 · 2022·2025년 여름" },
+        badge: { en: "Software Engineer · Summer 2024 & 2025", ko: "소프트웨어 엔지니어 · 2024·2025년 여름" },
         shortDescription: {
           en: "Built and run the live ordering, POS, and back-office system for a two-store business in Zhubei, Taiwan — 650+ commits, 211 test files. QR table ordering prints straight to the kitchen; the owner gets payroll from photographed time cards, a 20,877-row ingredient ledger with 21 months of price trends, and monthly P&L sent to LINE.",
           ko: "대만 주베이 두 매장의 실제 운영용 주문·POS·백오피스 시스템을 만들고 운영합니다(커밋 650개 이상, 테스트 파일 211개). QR 테이블 주문은 주방에서 바로 인쇄되고, 사장님은 출근 카드 사진으로 급여를, 20,877줄 식자재 장부로 21개월 단가 추이를, LINE으로 월 손익을 받습니다.",
