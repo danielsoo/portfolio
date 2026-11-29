@@ -1,0 +1,35 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage{mathptmx}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.8em}
+
+\begin{document}
+
+{\Large \textbf{Younsoo Park}}\\
+\href{mailto:danielpark0605@gmail.com}{danielpark0605@gmail.com} \quad | \quad (814) 810-1707 \quad | \quad \href{https://younsoopark.com}{younsoopark.com} \quad | \quad \href{https://github.com/danielsoo}{github.com/danielsoo}
+
+November 29, 2026
+
+Nuro Hiring Team\\
+Software Engineer, AI Platform -- New Grad\\
+Mountain View, CA
+
+Dear Nuro Hiring Team,
+
+I am a Computer Science student at Penn State, graduating in May 2027, and I am applying for the Software Engineer, AI Platform new grad role. The work I have enjoyed most sits exactly where your platform teams do: the data, evaluation, and performance infrastructure that decides whether an autonomy model can be trusted.
+
+In autonomous-driving research with Penn State's EcoCAR group, I am second author on a paper submitted to IEEE ITEC 2026 on diffusion-learned uncertainty for Tube MPC. I built the prediction side: an Argoverse 2 data pipeline over roughly 200K training scenarios with lane-map features, and a GRU predictor whose 3-second error is 31\% below a constant-velocity baseline. I then trained a diffusion model whose calibrated 90\% safety regions are about half the size of a fixed baseline, and ran 160-run CARLA cut-in batches to compare predictors in closed loop. Much of that work was data-pipeline and evaluation engineering, the part of the problem your Data Platform and Simulation teams own.
+
+At Levit, I worked on Shopport, an AI shopping app live on iOS and Android. I rebuilt its LLM routing on sentence embeddings, about 8$\times$ faster for confident cases, and built the evaluation and backfill platform used to measure routing quality in production. Per-gate latency profiling showed that model time-to-first-token, not prompt size, was the real bottleneck, after several plausible ideas had failed. More than once, that platform showed me the dashboard was wrong rather than the model. I contributed 730 commits and 143 merged PRs, including fixing a Kubernetes CronJob failure in production.
+
+I also care about performance close to the hardware. In a federated TinyML project I lead, I compressed intrusion-detection models 12.3$\times$ and cut ESP32 inference latency by 74.5\% across 48 configurations. As Project Manager for Vehicle Systems Engineering on Penn State's EcoCAR team, I coordinate software, hardware, controls, and safety teams on a 2026 Chevy Blazer, which is the kind of cross-team work your Onboard Systems engineers describe.
+
+I would be glad to contribute to Nuro's data, simulation, or ML infrastructure work. Thank you for your time and consideration.
+
+Sincerely,\\
+Younsoo Park
+
+\end{document}
