@@ -167,7 +167,7 @@ const experienceLogos = [
   },
   {
     src: "/logos/experience/hangukgwan.png",
-    alt: "Hangukgwan logo",
+    alt: "Hanguoguan logo",
     className: "p-0",
   },
   {

@@ -93,7 +93,7 @@ export const messages = {
       ko: "저는 박윤수입니다 — 펜실베니아 주립대학교 컴퓨터과학 전공(딘스 리스트, CS 학사 + 수학 부전공, 2027년 5월 졸업 예정)이며, 안정적인 AI 시스템과 풀스택 애플리케이션을 만드는 일에 열정이 있습니다.",
     },
     p2: {
-      en: "My research spans two places where AI has to be reliable: federated, adversarially robust TinyML for IoT security under Dr. Suman Saha and Dr. Peilong Li (to be presented at NCUR 2027), and uncertainty-aware motion prediction for autonomous driving, where a residual diffusion model gives a Tube MPC planner calibrated risk regions (second author, submitted to IEEE ITEC 2026). Outside the lab, I build real products: the live ordering and back-office system that runs both Hangukgwan stores, and OONA, a video and networking platform for filmmakers.",
+      en: "My research spans two places where AI has to be reliable: federated, adversarially robust TinyML for IoT security under Dr. Suman Saha and Dr. Peilong Li (to be presented at NCUR 2027), and uncertainty-aware motion prediction for autonomous driving, where a residual diffusion model gives a Tube MPC planner calibrated risk regions (second author, submitted to IEEE ITEC 2026). Outside the lab, I build real products: the live ordering and back-office system that runs both Hanguoguan stores, and OONA, a video and networking platform for filmmakers.",
       ko: "연구는 AI가 반드시 믿을 수 있어야 하는 두 곳에 있습니다. Suman Saha 교수님과 Peilong Li 교수님 지도 아래 IoT 보안을 위한 연합학습·적대적 강건성 TinyML을 연구하고(NCUR 2027 발표 예정), 자율주행에서는 잔차 diffusion 모델로 Tube MPC 플래너에 보정된 위험 영역을 주는 불확실성 인지 궤적 예측을 연구합니다(IEEE ITEC 2026 제출, 2저자). 연구실 밖에서는 실제 제품을 만듭니다. 한국관 두 매장을 실제로 운영하는 주문·백오피스 시스템과, 영화인을 위한 영상·네트워킹 플랫폼 OONA입니다.",
     },
     p3: {
@@ -253,7 +253,7 @@ export const messages = {
         role: { en: "Software Engineer", ko: "소프트웨어 엔지니어" },
         employmentType: { en: "Seasonal", ko: "시즌 근무" },
         org: {
-          en: "Hangukgwan — Ordering System (Taiwan)",
+          en: "Hanguoguan — Ordering System (Taiwan)",
           ko: "한국관 — 주문 시스템 (대만)",
         },
         location: { en: "Remote · Zhubei, Taiwan", ko: "원격 · 대만 주베이" },
@@ -887,7 +887,7 @@ export const messages = {
         ] as const satisfies readonly Bilingual[],
       },
       hangukgwan: {
-        title: { en: "Hangukgwan — Ordering App", ko: "한국관 — 주문 앱" },
+        title: { en: "Hanguoguan — Ordering App", ko: "한국관 — 주문 앱" },
         type: { en: "Full-Stack", ko: "풀스택" },
         badge: { en: "Software Engineer · Summer 2024 & 2025", ko: "소프트웨어 엔지니어 · 2024·2025년 여름" },
         shortDescription: {
@@ -895,8 +895,8 @@ export const messages = {
           ko: "대만 주베이 두 매장의 실제 운영용 주문·POS·백오피스 시스템을 만들고 운영합니다(커밋 650개 이상, 테스트 파일 211개). QR 테이블 주문은 주방에서 바로 인쇄되고, 사장님은 출근 카드 사진으로 급여를, 20,877줄 식자재 장부로 21개월 단가 추이를, LINE으로 월 손익을 받습니다.",
         },
         longDescription: {
-          en: "Hangukgwan is a Korean restaurant in Zhubei, Taiwan, with two locations, and this system runs its day-to-day business: every push to main deploys to the stores while they are open. I built it end to end — 650+ commits, 211 test files, about 42K lines across a Node.js / Express / MongoDB service on Vercel, a four-language Next.js site, and an Android POS app.\n\nOrders come in from QR codes at each table and print in the kitchen without anyone touching a screen. The owner said tickets took too long, so I replaced the 2–4 s polling with Pusher push events, and when Android Chrome blocked unattended printing, I moved printing into a Java POS app that sends ESC/POS jobs straight to the kitchen printer over TCP. Payments cover ECPay, split tender across cash and card, refunds, and VIP membership discounts.\n\nThen the back office. Payroll reads photographed punch cards in the browser, with no AI and no upload of staff records: it matches the time clock's dot-matrix digits against templates, flags handwriting for manual entry, and proposes overtime for the owner to confirm. The ingredient ledger imported 20,877 rows (NT$14.76M) of the owner's spreadsheets, so price trends go back 21 months from day one; supplier receipts are read with the Claude API after on-device OCR stalled at 22% line accuracy, for about $2.50 a month at 221 receipts. Monthly and annual P&L — revenue minus ingredients and labor — is built from daily close records and pushed to the owner on LINE.",
-          ko: "한국관은 대만 주베이에서 두 개 매장을 운영하는 한식당이고, 이 시스템이 매장의 하루 영업을 돌립니다. main에 올리는 순간 영업 중인 매장에 그대로 배포됩니다. Vercel 위의 Node.js / Express / MongoDB 서비스, 4개 언어 Next.js 사이트, 안드로이드 POS 앱까지 처음부터 끝까지 만들었습니다(커밋 650개 이상, 테스트 파일 211개, 약 4만 2천 줄).\n\n주문은 각 테이블의 QR 코드로 들어오고, 누구도 화면을 누르지 않아도 주방에서 인쇄됩니다. 사장님이 주문표가 늦게 나온다고 해서 2–4초 폴링을 Pusher 푸시로 바꿨고, 안드로이드 크롬이 무인 인쇄를 막자 인쇄를 Java POS 앱으로 옮겨 ESC/POS 작업을 TCP로 주방 프린터에 바로 보냅니다. 결제는 ECPay, 현금·카드 분할 결제, 환불, VIP 회원 할인까지 다룹니다.\n\n그다음은 백오피스입니다. 급여는 출근 카드 사진을 브라우저 안에서 읽습니다. AI도 쓰지 않고 직원 기록을 밖으로 보내지도 않습니다. 출근 기계의 점 숫자를 견본과 맞춰 읽고, 손글씨 칸은 직접 입력하라고 표시하고, 초과 근무는 제안만 해서 사장님이 확정합니다. 식자재 장부는 사장님이 엑셀로 적어 온 20,877줄(NT$1,476만)을 가져와 첫날부터 21개월 치 단가 추이가 보입니다. 기기 안 OCR이 줄 단위 정확도 22%에서 멈추자 업체 영수증은 Claude API로 읽게 했고, 한 달 221장 기준 약 2.5달러가 듭니다. 매출에서 식자재비와 인건비를 뺀 월·연 손익은 하루 마감 기록으로 계산해 LINE으로 사장님께 보냅니다.",
+          en: "Hanguoguan (韓國館) is a Korean food business in Zhubei, Taiwan, with two locations, and this system runs its day-to-day business: every push to main deploys to the stores while they are open. I built it end to end — 650+ commits, 211 test files, about 42K lines across a Node.js / Express / MongoDB service on Vercel, a four-language Next.js site, and an Android POS app.\n\nOrders come in from QR codes at each table and print in the kitchen without anyone touching a screen. The owner said tickets took too long, so I replaced the 2–4 s polling with Pusher push events, and when Android Chrome blocked unattended printing, I moved printing into a Java POS app that sends ESC/POS jobs straight to the kitchen printer over TCP. Payments cover ECPay, split tender across cash and card, refunds, and VIP membership discounts.\n\nThen the back office. Payroll reads photographed punch cards in the browser, with no AI and no upload of staff records: it matches the time clock's dot-matrix digits against templates, flags handwriting for manual entry, and proposes overtime for the owner to confirm. The ingredient ledger imported 20,877 rows (NT$14.76M) of the owner's spreadsheets, so price trends go back 21 months from day one; supplier receipts are read with the Claude API after on-device OCR stalled at 22% line accuracy, for about $2.50 a month at 221 receipts. Monthly and annual P&L — revenue minus ingredients and labor — is built from daily close records and pushed to the owner on LINE.",
+          ko: "한국관은 대만 주베이에서 두 개 매장을 운영하는 한식 업체이고, 이 시스템이 매장의 하루 영업을 돌립니다. main에 올리는 순간 영업 중인 매장에 그대로 배포됩니다. Vercel 위의 Node.js / Express / MongoDB 서비스, 4개 언어 Next.js 사이트, 안드로이드 POS 앱까지 처음부터 끝까지 만들었습니다(커밋 650개 이상, 테스트 파일 211개, 약 4만 2천 줄).\n\n주문은 각 테이블의 QR 코드로 들어오고, 누구도 화면을 누르지 않아도 주방에서 인쇄됩니다. 사장님이 주문표가 늦게 나온다고 해서 2–4초 폴링을 Pusher 푸시로 바꿨고, 안드로이드 크롬이 무인 인쇄를 막자 인쇄를 Java POS 앱으로 옮겨 ESC/POS 작업을 TCP로 주방 프린터에 바로 보냅니다. 결제는 ECPay, 현금·카드 분할 결제, 환불, VIP 회원 할인까지 다룹니다.\n\n그다음은 백오피스입니다. 급여는 출근 카드 사진을 브라우저 안에서 읽습니다. AI도 쓰지 않고 직원 기록을 밖으로 보내지도 않습니다. 출근 기계의 점 숫자를 견본과 맞춰 읽고, 손글씨 칸은 직접 입력하라고 표시하고, 초과 근무는 제안만 해서 사장님이 확정합니다. 식자재 장부는 사장님이 엑셀로 적어 온 20,877줄(NT$1,476만)을 가져와 첫날부터 21개월 치 단가 추이가 보입니다. 기기 안 OCR이 줄 단위 정확도 22%에서 멈추자 업체 영수증은 Claude API로 읽게 했고, 한 달 221장 기준 약 2.5달러가 듭니다. 매출에서 식자재비와 인건비를 뺀 월·연 손익은 하루 마감 기록으로 계산해 LINE으로 사장님께 보냅니다.",
         },
         highlights: [
           { en: "Production system for two stores; every push to main deploys live", ko: "두 매장의 실제 운영 시스템, main에 올리면 바로 영업 중인 매장에 배포" },
@@ -1092,9 +1092,9 @@ export const messages = {
       },
     },
     hangukgwan: {
-      title: { en: "Hangukgwan", ko: "한국관" },
+      title: { en: "Hanguoguan", ko: "한국관" },
       description: {
-        en: "Multilingual full-stack restaurant web app supporting Korean, English, Simplified & Traditional Chinese.",
+        en: "Multilingual full-stack web app supporting Korean, English, Simplified & Traditional Chinese.",
         ko: "다국어 풀스택 레스토랑 웹앱 — 한국어, 영어, 간체·번체 중국어 지원.",
       },
     },

@@ -273,7 +273,7 @@ export default function AICommandCoreHero() {
               className="bottom-[10%] right-[2%]"
               label="Product build"
               value="E2E"
-              detail="SIGNUM · ASME · Hangukgwan"
+              detail="SIGNUM · ASME · Hanguoguan"
             />
 
             <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-center font-mono">
