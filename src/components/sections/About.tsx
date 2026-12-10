@@ -190,11 +190,11 @@ export default function About() {
 
                   <div className="relative m-3 mt-0 min-h-72 overflow-hidden rounded-xl border border-cyan-300/20 bg-[#0b0f19]/65 sm:mt-3 sm:ml-0 sm:min-h-0">
                     <Image
-                      src="/projects/levit-shopport-ai/solo_photo.jpeg"
-                      alt="Younsoo Park standing in front of the Levit logo"
+                      src="/profile/portrait.jpg"
+                      alt="Younsoo Park in a navy suit"
                       fill
                       sizes="(max-width: 640px) 90vw, 30vw"
-                      className="object-cover object-[center_50%]"
+                      className="object-cover object-top"
                     />
                   </div>
                 </div>
