@@ -835,7 +835,7 @@ export const messages = {
           { en: "74.5% inference latency reduction for ESP32 deployment", ko: "ESP32 배포 시 추론 지연 74.5% 감소" },
           { en: "Evaluated 48 compression configurations across QAT/PTQ regimes", ko: "QAT/PTQ 체제에서 48가지 압축 구성 평가" },
           { en: "Adversarial robustness analysis using PGD attacks (ε-sweep 0.01–0.2)", ko: "PGD 공격(ε 0.01–0.2) 적대적 강건성 분석" },
-          { en: "Funded by Penn State CERS; presenting at NCUR 2027", ko: "Penn State CERS 지원; NCUR 2027 발표 예정" },
+          { en: "First author; funded by Penn State CERS; presenting at NCUR 2027", ko: "1저자; Penn State CERS 지원; NCUR 2027 발표 예정" },
         ] as const satisfies readonly Bilingual[],
         keyTakeaways: [
           {
